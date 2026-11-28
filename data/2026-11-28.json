@@ -7799,6 +7799,38 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎6号車 藤井 真弘（スコア6.07）。通算3連率35.5%・試走タイム—・ハンデ30m。\n対抗は○4号車 宮地 朗、▲は5号車 西村 昭紀。\n穴候補は1号車 田中 海斗（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       5,
+       6,
+       1
+      ],
+      "sanrenpuku": {
+       "combo": "1-5-6",
+       "payout": 290
+      },
+      "sanrentan": {
+       "combo": "5-6-1",
+       "payout": 2440
+      },
+      "winCombos": {
+       "fuku": [
+        "1-5-6"
+       ],
+       "tan": [
+        "5-6-1"
+       ]
+      },
+      "hits": {
+       "teppan": true,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -8033,6 +8065,38 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎5号車 別府 敬剛（スコア4.31）。通算3連率47.8%・試走タイム—・ハンデ30m。\n対抗は○1号車 花元 初美、▲は6号車 村瀬 月乃丞。\n穴候補は2号車 水口 寿治（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       5,
+       3,
+       6
+      ],
+      "sanrenpuku": {
+       "combo": "3-5-6",
+       "payout": 4130
+      },
+      "sanrentan": {
+       "combo": "5-3-6",
+       "payout": 16250
+      },
+      "winCombos": {
+       "fuku": [
+        "3-5-6"
+       ],
+       "tan": [
+        "5-3-6"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9442,5 +9506,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-28T12:13:51.184Z"
+ "resultsUpdatedAt": "2026-11-28T13:14:05.822Z"
 }
