@@ -8331,6 +8331,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎6号車 中村 杏亮（スコア4.19）。通算3連率48.5%・試走タイム—・ハンデ40m。\n対抗は○3号車 水崎 正二、▲は4号車 高林 亮。\n穴候補は5号車 中村 颯斗（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       5,
+       3,
+       4
+      ],
+      "sanrenpuku": {
+       "combo": "3-4-5",
+       "payout": 100
+      },
+      "sanrentan": {
+       "combo": "5-3-4",
+       "payout": 290
+      },
+      "winCombos": {
+       "fuku": [
+        "3-4-5"
+       ],
+       "tan": [
+        "5-3-4"
+       ]
+      },
+      "hits": {
+       "teppan": true,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9506,5 +9538,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-28T13:14:05.822Z"
+ "resultsUpdatedAt": "2026-11-28T13:54:14.238Z"
 }
