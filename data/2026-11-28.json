@@ -8863,6 +8863,38 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎6号車 藤井 真弘（スコア6.07）。通算3連率35.5%・試走タイム—・ハンデ30m。\n対抗は○4号車 宮地 朗、▲は5号車 西村 昭紀。\n穴候補は1号車 田中 海斗（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       1,
+       5,
+       6
+      ],
+      "sanrenpuku": {
+       "combo": "1-5-6",
+       "payout": 180
+      },
+      "sanrentan": {
+       "combo": "1-5-6",
+       "payout": 1330
+      },
+      "winCombos": {
+       "fuku": [
+        "1-5-6"
+       ],
+       "tan": [
+        "1-5-6"
+       ]
+      },
+      "hits": {
+       "teppan": true,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9097,6 +9129,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎2号車 田中 輝義（スコア1.50）。通算3連率41.6%・試走タイム—・ハンデ20m。\n対抗は○4号車 田中 正樹、▲は5号車 高宗 良次。\n穴候補は3号車 道智 亮介（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       2,
+       6,
+       4
+      ],
+      "sanrenpuku": {
+       "combo": "2-4-6",
+       "payout": 270
+      },
+      "sanrentan": {
+       "combo": "2-6-4",
+       "payout": 650
+      },
+      "winCombos": {
+       "fuku": [
+        "2-4-6"
+       ],
+       "tan": [
+        "2-6-4"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9331,6 +9395,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎5号車 田中 茂（スコア6.32）。通算3連率57.9%・試走タイム—・ハンデ30m。\n対抗は○6号車 川口 裕司、▲は1号車 花元 初美。\n穴候補は3号車 佐藤 裕児（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       5,
+       6,
+       3
+      ],
+      "sanrenpuku": {
+       "combo": "3-5-6",
+       "payout": 210
+      },
+      "sanrentan": {
+       "combo": "5-6-3",
+       "payout": 800
+      },
+      "winCombos": {
+       "fuku": [
+        "3-5-6"
+       ],
+       "tan": [
+        "5-6-3"
+       ]
+      },
+      "hits": {
+       "teppan": true,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": true,
+       "tanBalance": true,
+       "tanShoubu": true,
+       "sanrentan": true
+      }
      }
     },
     {
@@ -9565,10 +9661,42 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎5号車 別府 敬剛（スコア2.20）。通算3連率47.8%・試走タイム—・ハンデ30m。\n対抗は○6号車 中尾 貴志、▲は4号車 浜野 翼。\n穴候補は3号車 松尾 隆広（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       4,
+       6,
+       3
+      ],
+      "sanrenpuku": {
+       "combo": "3-4-6",
+       "payout": 1350
+      },
+      "sanrentan": {
+       "combo": "4-6-3",
+       "payout": 6310
+      },
+      "winCombos": {
+       "fuku": [
+        "3-4-6"
+       ],
+       "tan": [
+        "4-6-3"
+       ]
+      },
+      "hits": {
+       "teppan": true,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     }
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-28T14:14:04.051Z"
+ "resultsUpdatedAt": "2026-11-28T21:57:35.654Z"
 }
