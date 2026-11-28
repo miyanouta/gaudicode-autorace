@@ -8597,6 +8597,38 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎5号車 阿部 仁志（スコア5.12）。通算3連率46.0%・試走タイム—・ハンデ20m。\n対抗は○6号車 木山 優輝、▲は4号車 藤川 幸宏。\n穴候補は3号車 本門 延唯（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       6,
+       4,
+       5
+      ],
+      "sanrenpuku": {
+       "combo": "4-5-6",
+       "payout": 330
+      },
+      "sanrentan": {
+       "combo": "6-4-5",
+       "payout": 3710
+      },
+      "winCombos": {
+       "fuku": [
+        "4-5-6"
+       ],
+       "tan": [
+        "6-4-5"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": true,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9538,5 +9570,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-28T13:54:14.238Z"
+ "resultsUpdatedAt": "2026-11-28T14:14:04.051Z"
 }
