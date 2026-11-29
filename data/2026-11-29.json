@@ -3745,6 +3745,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎8号車 栗原 佳祐（スコア8.84）。通算3連率64.7%・試走タイム—・ハンデ50m。\n対抗は○3号車 佳元 光義、▲は7号車 村田 光希。\n穴候補は5号車 中野 政則（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       8,
+       1,
+       3
+      ],
+      "sanrenpuku": {
+       "combo": "1-3-8",
+       "payout": 1390
+      },
+      "sanrentan": {
+       "combo": "8-1-3",
+       "payout": 5270
+      },
+      "winCombos": {
+       "fuku": [
+        "1-3-8"
+       ],
+       "tan": [
+        "8-1-3"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     }
    ]
@@ -4979,6 +5011,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎6号車 木村 享平（スコア2.16）。通算3連率34.7%・試走タイム—・ハンデ30m。\n対抗は○4号車 鈴木 章夫、▲は8号車 森村 亮。\n穴候補は7号車 押田 和也（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       8,
+       2,
+       6
+      ],
+      "sanrenpuku": {
+       "combo": "2-6-8",
+       "payout": 560
+      },
+      "sanrentan": {
+       "combo": "8-2-6",
+       "payout": 1410
+      },
+      "winCombos": {
+       "fuku": [
+        "2-6-8"
+       ],
+       "tan": [
+        "8-2-6"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -5261,6 +5325,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎7号車 岡松 忠（スコア6.15）。通算3連率49.3%・試走タイム—・ハンデ30m。\n対抗は○5号車 鈴木 清市、▲は6号車 谷川 一貴。\n穴候補は3号車 猪熊 龍太（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       8,
+       3,
+       4
+      ],
+      "sanrenpuku": {
+       "combo": "3-4-8",
+       "payout": 6240
+      },
+      "sanrentan": {
+       "combo": "8-3-4",
+       "payout": 23820
+      },
+      "winCombos": {
+       "fuku": [
+        "3-4-8"
+       ],
+       "tan": [
+        "8-3-4"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9122,5 +9218,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-29T07:14:08.757Z"
+ "resultsUpdatedAt": "2026-11-29T08:13:59.534Z"
 }
