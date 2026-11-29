@@ -6895,6 +6895,38 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎8号車 青島 正樹（スコア4.27）。通算3連率50.8%・試走タイム—・ハンデ30m。\n対抗は○7号車 佐々木 啓、▲は5号車 鈴木 聡太。\n穴候補は1号車 芝崎 茂信（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       2,
+       3,
+       4
+      ],
+      "sanrenpuku": {
+       "combo": "2-3-4",
+       "payout": 800
+      },
+      "sanrentan": {
+       "combo": "2-3-4",
+       "payout": 2310
+      },
+      "winCombos": {
+       "fuku": [
+        "2-3-4"
+       ],
+       "tan": [
+        "2-3-4"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -7177,6 +7209,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎8号車 金子 大輔（スコア6.88）。通算3連率67.5%・試走タイム—・ハンデ20m。\n対抗は○7号車 浅倉 樹良、▲は6号車 伊藤 正真。\n穴候補は4号車 角南 一如（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       7,
+       3,
+       2
+      ],
+      "sanrenpuku": {
+       "combo": "2-3-7",
+       "payout": 4280
+      },
+      "sanrentan": {
+       "combo": "7-3-2",
+       "payout": 14740
+      },
+      "winCombos": {
+       "fuku": [
+        "2-3-7"
+       ],
+       "tan": [
+        "7-3-2"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9346,5 +9410,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-29T10:14:18.116Z"
+ "resultsUpdatedAt": "2026-11-29T11:13:47.538Z"
 }
