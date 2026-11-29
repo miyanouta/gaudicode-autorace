@@ -5639,6 +5639,38 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎7号車 岩沼 靖郎（スコア6.73）。通算3連率40.3%・試走タイム—・ハンデ20m。\n対抗は○8号車 亀井 政和、▲は3号車 荒川 哲也。\n穴候補は1号車 松本 渉（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       5,
+       7,
+       3
+      ],
+      "sanrenpuku": {
+       "combo": "3-5-7",
+       "payout": 1130
+      },
+      "sanrentan": {
+       "combo": "5-7-3",
+       "payout": 11720
+      },
+      "winCombos": {
+       "fuku": [
+        "3-5-7"
+       ],
+       "tan": [
+        "5-7-3"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -5921,6 +5953,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎8号車 田中 哲（スコア9.61）。通算3連率42.2%・試走タイム—・ハンデ20m。\n対抗は○2号車 中村 浩章、▲は4号車 戸塚 尚起。\n穴候補は6号車 高橋 義徳（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       3,
+       7,
+       6
+      ],
+      "sanrenpuku": {
+       "combo": "3-6-7",
+       "payout": 25570
+      },
+      "sanrentan": {
+       "combo": "3-7-6",
+       "payout": 76720
+      },
+      "winCombos": {
+       "fuku": [
+        "3-6-7"
+       ],
+       "tan": [
+        "3-7-6"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9218,5 +9282,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-29T08:13:59.534Z"
+ "resultsUpdatedAt": "2026-11-29T09:13:50.395Z"
 }
