@@ -8331,6 +8331,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎6号車 高宗 良次（スコア5.27）。通算3連率43.0%・試走タイム—・ハンデ40m。\n対抗は○4号車 本門 延唯、▲は5号車 水本 竜二。\n穴候補は3号車 西村 昭紀（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       6,
+       4,
+       5
+      ],
+      "sanrenpuku": {
+       "combo": "4-5-6",
+       "payout": 110
+      },
+      "sanrentan": {
+       "combo": "6-4-5",
+       "payout": 270
+      },
+      "winCombos": {
+       "fuku": [
+        "4-5-6"
+       ],
+       "tan": [
+        "6-4-5"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": true,
+       "tanShoubu": true,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -8565,6 +8597,38 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎6号車 中村 杏亮（スコア2.82）。通算3連率48.5%・試走タイム—・ハンデ50m。\n対抗は○5号車 藤川 幸宏、▲は4号車 中原 誠。\n穴候補は1号車 田中 海斗（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       5,
+       6,
+       3
+      ],
+      "sanrenpuku": {
+       "combo": "3-5-6",
+       "payout": 210
+      },
+      "sanrentan": {
+       "combo": "5-6-3",
+       "payout": 690
+      },
+      "winCombos": {
+       "fuku": [
+        "3-5-6"
+       ],
+       "tan": [
+        "5-6-3"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9506,5 +9570,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-29T13:15:00.345Z"
+ "resultsUpdatedAt": "2026-11-29T14:14:08.978Z"
 }
