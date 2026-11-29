@@ -7799,6 +7799,38 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎6号車 阿部 仁志（スコア4.96）。通算3連率46.0%・試走タイム—・ハンデ20m。\n対抗は○2号車 水崎 正二、▲は3号車 藤井 真弘。\n穴候補は1号車 水口 寿治（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       5,
+       2,
+       3
+      ],
+      "sanrenpuku": {
+       "combo": "2-3-5",
+       "payout": 750
+      },
+      "sanrentan": {
+       "combo": "5-2-3",
+       "payout": 3190
+      },
+      "winCombos": {
+       "fuku": [
+        "2-3-5"
+       ],
+       "tan": [
+        "5-2-3"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -8033,6 +8065,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎5号車 松尾 隆広（スコア4.42）。通算3連率43.0%・試走タイム—・ハンデ30m。\n対抗は○6号車 石橋 啓士、▲は3号車 道智 亮介。\n穴候補は4号車 壷井 亜羅汰（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       6,
+       5,
+       4
+      ],
+      "sanrenpuku": {
+       "combo": "4-5-6",
+       "payout": 1800
+      },
+      "sanrentan": {
+       "combo": "6-5-4",
+       "payout": 4630
+      },
+      "winCombos": {
+       "fuku": [
+        "4-5-6"
+       ],
+       "tan": [
+        "6-5-4"
+       ]
+      },
+      "hits": {
+       "teppan": true,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": true,
+       "tanBalance": true,
+       "tanShoubu": true,
+       "sanrentan": true
+      }
      }
     },
     {
@@ -9442,5 +9506,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-29T12:13:56.523Z"
+ "resultsUpdatedAt": "2026-11-29T13:15:00.345Z"
 }
