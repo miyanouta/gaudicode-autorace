@@ -8863,6 +8863,38 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎6号車 木山 優輝（スコア3.48）。通算3連率44.9%・試走タイム—・ハンデ30m。\n対抗は○5号車 阿部 仁志、▲は1号車 水崎 正二。\n穴候補は2号車 藤井 真弘（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       6,
+       2,
+       3
+      ],
+      "sanrenpuku": {
+       "combo": "2-3-6",
+       "payout": 1940
+      },
+      "sanrentan": {
+       "combo": "6-2-3",
+       "payout": 5300
+      },
+      "winCombos": {
+       "fuku": [
+        "2-3-6"
+       ],
+       "tan": [
+        "6-2-3"
+       ]
+      },
+      "hits": {
+       "teppan": true,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9097,6 +9129,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎2号車 花元 初美（スコア5.09）。通算3連率41.7%・試走タイム—・ハンデ10m。\n対抗は○5号車 道智 亮介、▲は4号車 根本 将人。\n穴候補は3号車 水口 寿治（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       5,
+       2,
+       4
+      ],
+      "sanrenpuku": {
+       "combo": "2-4-5",
+       "payout": 640
+      },
+      "sanrentan": {
+       "combo": "5-2-4",
+       "payout": 2020
+      },
+      "winCombos": {
+       "fuku": [
+        "2-4-5"
+       ],
+       "tan": [
+        "5-2-4"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": true,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9331,6 +9395,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎5号車 別府 敬剛（スコア4.50）。通算3連率47.8%・試走タイム—・ハンデ10m。\n対抗は○6号車 高宗 良次、▲は3号車 田中 正樹。\n穴候補は2号車 松尾 隆広（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       6,
+       4,
+       3
+      ],
+      "sanrenpuku": {
+       "combo": "3-4-6",
+       "payout": 620
+      },
+      "sanrentan": {
+       "combo": "6-4-3",
+       "payout": 4310
+      },
+      "winCombos": {
+       "fuku": [
+        "3-4-6"
+       ],
+       "tan": [
+        "6-4-3"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -9565,10 +9661,42 @@
        "reason": "ハンデ0の最前スタート、逃げ残りに期待"
       },
       "comment": "◎3号車 田中 茂（スコア6.59）。通算3連率57.9%・試走タイム—・ハンデ20m。\n対抗は○6号車 川口 裕司、▲は5号車 中尾 貴志。\n穴候補は1号車 田中 輝義（ハンデ0の最前スタート、逃げ残りに期待）。"
+     },
+     "result": {
+      "top3": [
+       3,
+       4,
+       6
+      ],
+      "sanrenpuku": {
+       "combo": "3-4-6",
+       "payout": 350
+      },
+      "sanrentan": {
+       "combo": "3-4-6",
+       "payout": 3300
+      },
+      "winCombos": {
+       "fuku": [
+        "3-4-6"
+       ],
+       "tan": [
+        "3-4-6"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     }
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-29T14:14:08.978Z"
+ "resultsUpdatedAt": "2026-11-29T21:57:18.834Z"
 }
