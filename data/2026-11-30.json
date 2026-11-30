@@ -605,6 +605,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎4号車 池浦 一博（スコア3.92）。通算3連率43.4%・試走タイム—・ハンデ20m。\n対抗は○5号車 松生 信二、▲は8号車 柴田 健治。\n穴候補は6号車 和田 健吾（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       4,
+       5,
+       8
+      ],
+      "sanrenpuku": {
+       "combo": "4-5-8",
+       "payout": 270
+      },
+      "sanrentan": {
+       "combo": "4-5-8",
+       "payout": 990
+      },
+      "winCombos": {
+       "fuku": [
+        "4-5-8"
+       ],
+       "tan": [
+        "4-5-8"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": true,
+       "shoubu": true,
+       "tanTeppan": false,
+       "tanBalance": true,
+       "tanShoubu": true,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -887,6 +919,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎6号車 占部 健太（スコア4.09）。通算3連率36.1%・試走タイム—・ハンデ30m。\n対抗は○8号車 人見 剛志、▲は7号車 藤本 悠仁。\n穴候補は3号車 安東 久隆（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       1,
+       8,
+       6
+      ],
+      "sanrenpuku": {
+       "combo": "1-6-8",
+       "payout": 3150
+      },
+      "sanrentan": {
+       "combo": "1-8-6",
+       "payout": 44900
+      },
+      "winCombos": {
+       "fuku": [
+        "1-6-8"
+       ],
+       "tan": [
+        "1-8-6"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -5504,5 +5568,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-30T02:13:55.850Z"
+ "resultsUpdatedAt": "2026-11-30T02:49:08.833Z"
 }
