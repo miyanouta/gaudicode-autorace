@@ -1861,6 +1861,38 @@
        "reason": "試走タイム—で下位スコアからの一発候補"
       },
       "comment": "◎8号車 柴田 健治（スコア2.76）。通算3連率42.0%・試走タイム—・ハンデ40m。\n対抗は○5号車 西村 義正、▲は6号車 赤堀 翼。\n穴候補は2号車 国本 一（試走タイム—で下位スコアからの一発候補）。"
+     },
+     "result": {
+      "top3": [
+       2,
+       3,
+       4
+      ],
+      "sanrenpuku": {
+       "combo": "2-3-4",
+       "payout": 3070
+      },
+      "sanrentan": {
+       "combo": "2-3-4",
+       "payout": 10530
+      },
+      "winCombos": {
+       "fuku": [
+        "2-3-4"
+       ],
+       "tan": [
+        "2-3-4"
+       ]
+      },
+      "hits": {
+       "teppan": false,
+       "balance": false,
+       "shoubu": false,
+       "tanTeppan": false,
+       "tanBalance": false,
+       "tanShoubu": false,
+       "sanrentan": false
+      }
      }
     },
     {
@@ -5632,5 +5664,5 @@
    ]
   }
  ],
- "resultsUpdatedAt": "2026-11-30T03:56:52.690Z"
+ "resultsUpdatedAt": "2026-11-30T04:14:03.812Z"
 }
